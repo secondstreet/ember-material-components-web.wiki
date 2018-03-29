@@ -1,0 +1,26 @@
+- Agate Akita
+- Beryl Beagle
+- Citrine Chihuahua
+- Diamond Doberman
+- Emerald English setter
+- Feldspar French bulldog
+- Garnet Greyhound
+- Hematite Harrier
+- Ivory Irish terrier
+- Jet Jindo
+- Kunzite Keeshond
+- Lapis lazuli Labrador
+- Moonstone Maltese
+- Nephrite Newfoundland
+- Opal Otterhound
+- Pearl Pekingese
+- Quartz Queensland heeler
+- Ruby Rottweiler
+- Sapphire Shih tzu
+- Topaz Tibetan Mastiff
+- Unakite Utonagan
+- Variscite Vizsla
+- _____ Whippet
+- _____ Xoloitzcuintli
+- _____ Yorkshire terrier
+- Zircon Zuchon
