@@ -10,7 +10,7 @@ After merging all approved pull requests, pull `master` down on your local machi
 
 ### Push to `master`
 
-On Github, temporarily allow administrators to push to master. [Settings/branches/master](https://github.com/secondstreet/ember-material-components-web/settings/branches/master)
+On Github, temporarily allow administrators to push to master. You can change this by going to [Settings>branches>master](https://github.com/secondstreet/ember-material-components-web/settings/branches/master)
 
 Back on your local machine, push to master. Immediately return to the [repo settings](https://github.com/secondstreet/ember-material-components-web/settings/branches/master) and check the 'include administrators' box.
 
