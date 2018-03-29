@@ -3,9 +3,9 @@
 After merging all approved pull requests, pull `master` down on your local machine. Then run this command in the terminal to get a nicely formatted list ```git log --pretty=format:'- %s' `git describe --tags --abbrev=0`..HEAD```
 
 ### Update the Changelog & Version Number
- - paste your fancy markdown list in changelog.md and get the next ["Gemstone+Dog"](https://github.com/secondstreet/ember-material-components-web/wiki/Version-Naming). 
- - update the version number in package.json
- - commit those two changes. Use this format for the subject `:bookmark: Release v0.0.00` and use the pretty list as the body.
+ - Paste your fancy markdown list in changelog.md and get the next ["Gemstone+Dog"](https://github.com/secondstreet/ember-material-components-web/wiki/Version-Naming). 
+ - Update the version number in package.json
+ - Commit those two changes. Use this format for the subject `:bookmark: Release v0.0.00` and use the pretty list as the body.
  - Double check your commit with a `git diff`
 
 ### Push to `master`
