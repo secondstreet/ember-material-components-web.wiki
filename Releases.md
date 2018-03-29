@@ -1,6 +1,6 @@
 # Create a Release Commit
 
-After merging all approved pull requests, pull `master` down on your local machine. Then run this command in the terminal to get a nicely formatted list `git log --pretty=format:'- %s' `git describe --tags --abbrev=0`..HEAD`
+After merging all approved pull requests, pull `master` down on your local machine. Then run this command in the terminal to get a nicely formatted list ```git log --pretty=format:'- %s' `git describe --tags --abbrev=0`..HEAD```
 
 ### Update the Changelog & Version Number
  - paste your fancy markdown list in changelog.md and get the next "Gemstone+Dog" from here. 
