@@ -15,7 +15,7 @@ On Github, temporarily allow administrators to push to master. [Settings/branche
 Back on your local machine, push to master. Immediately return to the [repo settings](https://github.com/secondstreet/ember-material-components-web/settings/branches/master) and check the 'include administrators' box.
 
 
-# Create new Release
+# Create a new Release
 
  - Copy the format from previous releases
  - Tag name should be formatted like this: `v0.0.00`
@@ -23,7 +23,7 @@ Back on your local machine, push to master. Immediately return to the [repo sett
  - Modify the body as necessary. Include the markdown formatted list of changes in the **Changes** section. 
 
 
-# Update version on NPM
+# Update the version on NPM
 
  - Git pull once again to get the latest tag
  - Then run `npm publish`
